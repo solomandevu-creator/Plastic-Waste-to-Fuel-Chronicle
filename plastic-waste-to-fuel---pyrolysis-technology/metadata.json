@@ -1,0 +1,6 @@
+{
+  "name": "Plastic Waste to Fuel - Pyrolysis Technology",
+  "description": "Interactive scientific research showcase for Plastic Waste to Fuel conversion through Pyrolysis Technology presented at ICRAMERD 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
